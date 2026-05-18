@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lunita 🌙💕</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    height:100vh;
+
+    background:
+    radial-gradient(circle at top,
+    #2d1b4e 0%,
+    #12152d 35%,
+    #070811 70%,
+    #000 100%);
+
+    font-family:Arial, sans-serif;
+}
+
+/* NEBULOSA */
+
+.nebula{
+
+    position:absolute;
+
+    width:700px;
+    height:700px;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    opacity:.35;
+
+    animation: mover 14s ease-in-out infinite;
+
+}
+
+.n1{
+
+    background:#7b2cbf;
+
+    top:-200px;
+    left:-150px;
+
+}
+
+.n2{
+
+    background:#4361ee;
+
+    bottom:-250px;
+    right:-180px;
+
+    animation-delay:4s;
+
+}
+
+.n3{
+
+    background:#ff4d8d;
+
+    top:20%;
+    right:20%;
+
+    width:500px;
+    height:500px;
+
+    animation-delay:2s;
+
+}
+
+@keyframes mover{
+
+    0%,100%{
+        transform:translate(0,0) scale(1);
+    }
+
+    50%{
+        transform:translate(40px,-30px) scale(1.1);
+    }
+
+}
+
+/* ESTRELLAS */
+
+.star{
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+    border-radius:50%;
+    animation: brillar 3s infinite;
+}
+
+@keyframes brillar{
+
+    0%,100%{
+        opacity:.2;
+        transform:scale(1);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(2);
+    }
+
+}
+
+/* ESTRELLAS GRANDES */
+
+.big-star{
+
+    position:absolute;
+
+    color:white;
+
+    font-size:18px;
+
+    opacity:.8;
+
+    animation: sparkle 4s infinite;
+
+}
+
+@keyframes sparkle{
+
+    0%,100%{
+        opacity:.3;
+        transform:scale(1);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.4);
+    }
+
+}
+
+/* TEXTO ESQUINA */
+
+.esquina{
+
+    position:absolute;
+
+    top:20px;
+    left:20px;
+
+    color:#ffd7f3;
+
+    font-size:20px;
+
+    font-family:"Brush Script MT", cursive;
+
+    letter-spacing:1px;
+
+    text-shadow:
+        0 0 8px #ff8bd6,
+        0 0 18px #ff4dc4,
+        0 0 30px #ff1493;
+
+    z-index:10;
+
+}
+
+/* CONTENEDOR */
+
+.container{
+
+    position:relative;
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:2;
+}
+
+/* TEXTO */
+
+.texto{
+
+    width:700px;
+
+    color:#ffd7f3;
+
+    font-size:42px;
+
+    line-height:1.8;
+
+    text-align:center;
+
+    font-family:"Brush Script MT", cursive;
+
+    text-shadow:
+        0 0 12px #ff8bd6,
+        0 0 25px #ff4dc4,
+        0 0 50px #ff1493;
+
+}
+
+/* CURSOR */
+
+.cursor{
+
+    display:inline-block;
+
+    color:white;
+
+    animation: cursor .7s infinite;
+
+}
+
+@keyframes cursor{
+
+    50%{
+        opacity:0;
+    }
+
+}
+
+/* LUNA */
+
+.moon-container{
+
+    position:absolute;
+
+    right:7%;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:320px;
+    height:320px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* AURORA */
+
+.aura{
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(circle,
+    rgba(255,255,255,.25) 0%,
+    rgba(120,170,255,.12) 40%,
+    rgba(255,255,255,0) 70%);
+
+    animation: pulse 5s ease-in-out infinite;
+
+}
+
+@keyframes pulse{
+
+    0%,100%{
+        transform:scale(1);
+        opacity:.7;
+    }
+
+    50%{
+        transform:scale(1.08);
+        opacity:1;
+    }
+
+}
+
+.moon{
+
+    position:relative;
+
+    width:320px;
+    height:320px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(circle at 30% 30%,
+    #ffffff 0%,
+    #f0f0f0 30%,
+    #b0b0b0 65%,
+    #6d6d6d 100%);
+
+    box-shadow:
+        0 0 80px rgba(255,255,255,.55),
+        0 0 160px rgba(170,200,255,.2);
+
+    clip-path:circle(0% at 50% 50%);
+
+    animation:
+        formarLuna 6s ease forwards,
+        flotar 6s ease-in-out infinite 6s;
+
+}
+
+/* FORMACIÓN */
+
+@keyframes formarLuna{
+
+    0%{
+        clip-path:circle(0% at 50% 50%);
+        transform:scale(.2) rotate(-180deg);
+        opacity:0;
+    }
+
+    100%{
+        clip-path:circle(75% at 50% 50%);
+        transform:scale(1) rotate(0deg);
+        opacity:1;
+    }
+
+}
+
+/* CRÁTERES */
+
+.crater{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(120,120,120,.28);
+}
+
+.c1{
+    width:28px;
+    height:28px;
+    top:80px;
+    left:80px;
+}
+
+.c2{
+    width:20px;
+    height:20px;
+    top:140px;
+    right:70px;
+}
+
+.c3{
+    width:35px;
+    height:35px;
+    bottom:80px;
+    left:120px;
+}
+
+.c4{
+    width:18px;
+    height:18px;
+    bottom:110px;
+    right:100px;
+}
+
+.c5{
+    width:14px;
+    height:14px;
+    top:180px;
+    left:90px;
+}
+
+/* FLOTAR */
+
+@keyframes flotar{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+}
+
+/* COMETA */
+
+.cometa{
+
+    position:absolute;
+
+    width:260px;
+    height:4px;
+
+    background:
+    linear-gradient(to left, white, transparent);
+
+    top:10%;
+    left:-300px;
+
+    transform:rotate(-25deg);
+
+    animation: cometa 11s linear infinite;
+
+    box-shadow:
+        0 0 25px white;
+
+}
+
+@keyframes cometa{
+
+    from{
+        transform:translateX(0) translateY(0) rotate(-25deg);
+        opacity:1;
+    }
+
+    to{
+        transform:translateX(2100px) translateY(650px) rotate(-25deg);
+        opacity:0;
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- NEBULOSAS -->
+
+<div class="nebula n1"></div>
+<div class="nebula n2"></div>
+<div class="nebula n3"></div>
+
+<!-- TEXTO ESQUINA -->
+
+<div class="esquina">
+    <span id="cornerTyping"></span>
+</div>
+
+<!-- COMETA -->
+
+<div class="cometa"></div>
+
+<!-- ESTRELLAS -->
+
+<script>
+
+for(let i=0;i<180;i++){
+
+    const star = document.createElement("div");
+
+    star.classList.add("star");
+
+    star.style.left = Math.random()*100 + "%";
+    star.style.top = Math.random()*100 + "%";
+
+    star.style.animationDelay = Math.random()*4 + "s";
+
+    document.body.appendChild(star);
+
+}
+
+/* ESTRELLAS GRANDES */
+
+for(let i=0;i<18;i++){
+
+    const bigStar = document.createElement("div");
+
+    bigStar.classList.add("big-star");
+
+    bigStar.innerHTML = "✦";
+
+    bigStar.style.left = Math.random()*100 + "%";
+    bigStar.style.top = Math.random()*100 + "%";
+
+    bigStar.style.animationDelay = Math.random()*5 + "s";
+
+    document.body.appendChild(bigStar);
+
+}
+
+</script>
+
+<!-- TEXTO PRINCIPAL -->
+
+<div class="container">
+
+    <div class="texto">
+        <span id="typing"></span><span class="cursor">|</span>
+    </div>
+
+</div>
+
+<!-- LUNA -->
+
+<div class="moon-container">
+
+    <div class="aura"></div>
+
+    <div class="moon">
+
+        <div class="crater c1"></div>
+        <div class="crater c2"></div>
+        <div class="crater c3"></div>
+        <div class="crater c4"></div>
+        <div class="crater c5"></div>
+
+    </div>
+
+</div>
+
+<script>
+
+const text = `En tus brazos siento aquella flor
+Marchitada de un jacarandá
+
+Sos la diosa ama de mi sol
+Que me brinda luz en la oscuridad 🌙💕`;
+
+let i = 0;
+
+function writeText(){
+
+    if(i < text.length){
+
+        document.getElementById("typing").innerHTML += text.charAt(i);
+
+        i++;
+
+        setTimeout(writeText, 90);
+
+    }else{
+
+        writeCorner();
+
+    }
+
+}
+
+setTimeout(writeText, 2000);
+
+/* TEXTO ESQUINA */
+
+const cornerText = "solecito te ama 💗";
+
+let j = 0;
+
+function writeCorner(){
+
+    if(j < cornerText.length){
+
+        document.getElementById("cornerTyping").innerHTML += cornerText.charAt(j);
+
+        j++;
+
+        setTimeout(writeCorner, 100);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
